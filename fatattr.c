@@ -120,7 +120,7 @@ parse_attr(const char *attrs)
       exit(EX_USAGE);
     }
 
-    attr |= 1 << (p-bit_to_char);
+    attr |= (uint32_t)1 << (p-bit_to_char);
     attrs++;
   }
 
