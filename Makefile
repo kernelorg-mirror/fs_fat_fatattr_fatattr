@@ -39,11 +39,11 @@ release:
 	$(MAKE) spec
 	$(MAKE) distclean
 
-mkzftree: $(OBJS)
-	$(CC) $(LDFLAGS) -o mkzftree $(OBJS) $(LIBS)
+fatattr: $(OBJS)
+	$(CC) $(LDFLAGS) -o fatattr $(OBJS) $(LIBS)
 
 spotless: distclean
-	rm -f configure config.h.in zisofs-tools.spec
+	rm -f configure config.h.in fatattr.spec
 
 install: all
 	mkdir -p $(INSTALLROOT)$(bindir)
@@ -73,7 +73,7 @@ configure: configure.in aclocal.m4
 VERSION = $(shell cat version)
 
 version.h: version
-	echo "#define ZISOFS_TOOLS_VERSION \"$(VERSION)\"" > version.h
+	echo "#define FATATTR_VERSION \"$(VERSION)\"" > version.h
 
 fatattr.spec: fatattr.spec.in version
 	sed -e 's/@@VERSION@@/$(VERSION)/g' < $< > $@

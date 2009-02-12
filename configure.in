@@ -46,7 +46,6 @@ AC_CHECK_MEMBERS(struct stat.st_mtim.tv_nsec, , , [#include <sys/stat.h>])
 AH_TEMPLATE([HAVE_STRUCT_STAT_ST_MTIM_TV_NSEC], 
           [Define to 1 if `struct stat.st_[mca]tim' are struct timespec])
 
-AC_SEARCH_LIBS(compress2, z, , [AC_MSG_ERROR(zlib not found, cannot continue)])
 AC_SEARCH_LIBS(getopt_long, [getopt getopt_long])
 AC_CHECK_FUNCS(getopt_long)
 AH_TEMPLATE([HAVE_GETOPT_LONG], [Define to 1 if you have the `getopt_long' function])
