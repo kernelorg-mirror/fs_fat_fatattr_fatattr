@@ -11,6 +11,9 @@ mandir  = @mandir@
 # System binaries
 sbindir = @sbindir@
 
+# Data root dir
+datarootdir = @datarootdir@
+
 # Install into chroot area
 # Useful when making rpms and similar
 INSTALLROOT = 
