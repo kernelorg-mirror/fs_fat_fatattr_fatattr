@@ -67,6 +67,9 @@ configure: configure.in aclocal.m4
 	autoconf
 	rm -f MCONFIG config.cache config.log config.status config.h
 
+dist: config spec
+	$(MAKE) distclean
+
 #
 # Version header
 #
